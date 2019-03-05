@@ -124,12 +124,26 @@ Possible DR reductions: *Tank Killer* Perk 36%, *Anti-armor* effect 50%. *Perfor
 
 Base DR | Base | TK + Perf| AA + TK + Perf | Increase
 ----------|------------------:|-----------:|--------------:|-------------:
+25 | 45.14 | 63.36 | 63.36 | 40.4%
+50 | 35.03 | 49.72 | 63.36 | 80.8%
+75 | 30.19 | 42.86 | 55.23 | 82.9%
+100 | 27.17 | 38.57 | 49.72 | 82.9%
+150 | 23.42 | 33.26 | 42.86 | 83.0%
+200 | 21.08 | 29.93 | 38.57 | 82.9%
+300 | 18.17 | 25.81 | 33.25 | 82.9%
 
-*Scorchbeast Queen*: **** rounds at base and **** at best.
+*Scorchbeast Queen*: **2641** rounds at base and **1444** at best.
 
 The base damage can be further improved via *Rifleman* perks (+60% damage), *Bloody mess* (+15% damage) and *Adrenaline* (+60% damage) for a total of 194.4% more damage increase: **188.4**:
 
 Base DR | Base | TK + Perf | AA + TK + Perf | Increase
 ----------|------------------:|--------------:|-------------:|------:
+25 | 186.53 | 186.53 | 186.53 | 0%
+50 | 153.09 | 186.53 | 186.53 | 21.8%
+75 | 131.98 | 186.53 | 186.53 | 41.3%
+100 | 118.79 | 168.62 | 186.53 | 57.0%
+150 | 102.40 | 145.36 | 186.53 | 82.1%
+200 | 92.17 | 130.83 | 168.62 | 82.9% 
+300 | 79.46 | 112.79 | 145.36 | 82.9%
 
-*Scorchbeast Queen*: **** rounds at base and **** at best; w/o Adrenaline: **** base, **** best.
+*Scorchbeast Queen*: **605** rounds at base and **330** at best; w/o Adrenaline: **1148** base, **627** best.
