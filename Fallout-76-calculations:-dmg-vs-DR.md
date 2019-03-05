@@ -1,0 +1,53 @@
+In the game Fallout 76, dealing damage is affected by the Damage Reduction (DR) of the enemy, but this is not a flat reduction, rather a degressive curve: bigger DR reduces damage sub-linearly.
+
+The [formula](https://fallout.fandom.com/wiki/Damage_Resistance#For_Projectile_Damage) is as follows:
+
+```java
+Math.min(0.99, 0.5 * Math.pow((damage / dr), 0.366)) * damage
+```
+
+It depends on the damage to be dealt, the DR of the target and a power function close to cube root. The effect is that low damage are disproportionately ineffective against high DR enemies.
+
+There exist perks and effects that can reduce the DR (so-called anti-armor modifiers) of a target or increase the damage output per hit. 
+
+Multiple anti-armor modifiers stack via remainder multiplication instead of additive. For example, a 50% Anti-armor effect leaves half the DR. Then a 45% extra armor ignore leaves 55% of that 50%:
+
+```
+1 - (1 - 0.5) * (1 - 0.45) = 0.725
+```
+
+That is, **72.5%** of the original DR is ignored instead of 95%. The ignore percentage is capped at 90% anyway. The best possible in-game ignore is from *Anti-armor* (50%) + *Incisor* (75%) with a total of **87.5%** ignored.
+
+The following tables try to summarize the cross-effects of these:
+
+### Minigun
+
+Base damage: **25**.
+Possible DR reductions: *Stabilized* Perk 45%, *Anti-armor* effect 50%.
+
+Base DR | Base | Stabilized | AA + St | Increase
+----------|------------------:|-----------:|--------------:|-------------:
+25 | 12.5 | 15.55 | 20.04 | 60.3%
+50 | 9.69 | 12.07 | 15.56 | 60.6%
+75 | 8.36 | 10.4 | 13.41 | 60.4%
+100 | 7.52 | 9.37 | 12.07 |  60.5%
+150 | 6.48 | 8.07 | 10.4 | 60.5%
+200 | 5.84 | 7.27 | 9.37 | 60.4%
+300 | 5.04 | 6.26 | 8.07 | 60.1%
+
+Assuming soloing the end-boss, the *Scorchbeast Queen* with DR 300 and 48.000 health total, it would take **9,523** rounds at base and **5,947** at best to kill her (assuming every bullet hits).
+
+The base damage can be further improved via *Heavy Gunner* perks (+60% damage), *Bloody mess* (+15% damage) and *Adrenaline* (+60% damage) for a total of 194.4% more damage increase: **73,6**:
+
+Base DR | Base | Stabilized | AA + St | Increase
+----------|------------------:|--------------:|-------------:|------:
+25 | 54.63 | 67.99 | 72.86 | 33.4%
+50 | 42.39 | 52.76 | 67.99 | 60,4%
+75 | 36.54 | 45.48 | 58.62 | 60,4%
+100 | 32.89 | 40.94 | 52.76 | 60,4%
+150 | 28.35 | 35.29 | 45.48 | 60,4%
+200 | 25.52 | 31.76 | 40.94 | 60,4%
+300 | 22.00 | 27.38 | 35.29 | 60,4%
+
+*Scorchbeast Queen*: **2,182** rounds at base and **1361** at best.
+
