@@ -147,3 +147,14 @@ Base DR | Base | TK + Perf | AA + TK + Perf | Increase
 300 | 79.46 | 112.79 | 145.36 | 82.9%
 
 *Scorchbeast Queen*: **605** rounds at base and **330** at best; w/o Adrenaline: **1148** base, **627** best.
+
+### Summary
+
+To summarize, the cost of killing the Scorchbeast Queen is:
+
+Weapon | Base | Base + Max AA | Perks | Perks + Max AA | Perks + Adrenaline | Perks + Adrenaline + Max AA |
+-----|------:|---------:|---------:|---------:|---------:|---------:|
+Minigun | 25 | 9,523 | 5,947 | 4146 | 2585 | 2,182 | 1361
+Gatling Gun | 84 | 1822 | 1136 | 791 | 493 | 416 | 260
+Super Sledge | 150 | 825 | 386 | 358 | 175 | 188 | 109
+Handmade | 64 | 2641 | 1444 | 1148 | 627 | 605 | 330
