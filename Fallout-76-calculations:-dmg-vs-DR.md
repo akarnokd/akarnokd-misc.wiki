@@ -51,6 +51,8 @@ Base DR | Base | Stabilized | AA + St | Increase
 
 *Scorchbeast Queen*: **2,182** rounds at base and **1361** at best.
 
+Note though that Adrenaline has to be popped up via kills as the effect lasts 30 seconds after each kill. Without Adrenaline, the numbers are: **4146** rounds at base and **2585** at best.
+
 ### Super Sledge
 
 Base damage: **150**.
@@ -67,3 +69,19 @@ Base DR | Base | Incisor | AA + Inc | Increase
 300 | 58.19 | 96.65 | 124.57 | 113%
 
 *Scorchbeast Queen*: **825** swings at base and **386** at best.
+
+The damage can be propped up via Slugger (+60%), Bloody mess (+15%) and Adrenaline (+60%) too: **441.6** damage.
+
+Base DR | Base | Incisor | AA + Inc | Increase
+----------|------------------:|-----------:|--------------:|-------------:
+25 | 437 | 437 | 437 | 0%
+50 | 437 | 437 | 437 | 0%
+75 | 422 | 437 | 437 | 3.5%
+100 | 380 | 437 | 437 | 15%
+150 | 327 | 437 | 437 | 33.6%
+200 | 295 | 437 | 437 | 48.1%
+300 | 254 | 422 | 437 | 75%
+
+*Scorchbeast Queen*: **188** swings at base and **109** at best; w/o Adrenaline: **358** base, **175** w/o Adrenaline.
+
+*Note that due to the cap in the formula, this deals the maximum possible damage against all the listed DRs.*
