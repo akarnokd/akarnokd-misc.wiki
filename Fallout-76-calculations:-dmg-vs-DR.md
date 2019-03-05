@@ -74,13 +74,13 @@ The base damage can be further improved via *Heavy Gunner* perks (+60% damage), 
 
 Base DR | Base | Stabilized | AA + St | Increase
 ----------|------------------:|--------------:|-------------:|------:
-25 | 244.82 | 244.82 | 244.82
-50 | 221.96 | 244.82 | 244.82
-75 | 191.35 | 238.15 | 244.82
-100 | 172.23 | 214.35 | 244.82
-150 | 148.47 | 184.79 | 238.15
-200 | 133.63 | 166.32 | 214.35
-300 | 115.21 | 143.38 | 184.79
+25 | 244.82 | 244.82 | 244.82 | 0%
+50 | 221.96 | 244.82 | 244.82 | 10%
+75 | 191.35 | 238.15 | 244.82 | 27.9%
+100 | 172.23 | 214.35 | 244.82 | 42.1%
+150 | 148.47 | 184.79 | 238.15 | 60.4%
+200 | 133.63 | 166.32 | 214.35 | 60.4%
+300 | 115.21 | 143.38 | 184.79 | 60.4%
 
 *Scorchbeast Queen*: **416** rounds at base and **260** at best; w/o Adrenaline: **791** base, **493** best.
 
@@ -118,3 +118,18 @@ Base DR | Base | Incisor | AA + Inc | Increase
 *Note that due to the cap in the formula, this deals the maximum possible damage against all the listed DRs.*
 
 ### Handmade Rifle
+
+Base damage: **64**.
+Possible DR reductions: *Tank Killer* Perk 36%, *Anti-armor* effect 50%. *Perforating magazine*: 40% Combined: 80.8%
+
+Base DR | Base | TK + Perf| AA + TK + Perf | Increase
+----------|------------------:|-----------:|--------------:|-------------:
+
+*Scorchbeast Queen*: **** rounds at base and **** at best.
+
+The base damage can be further improved via *Rifleman* perks (+60% damage), *Bloody mess* (+15% damage) and *Adrenaline* (+60% damage) for a total of 194.4% more damage increase: **188.4**:
+
+Base DR | Base | TK + Perf | AA + TK + Perf | Increase
+----------|------------------:|--------------:|-------------:|------:
+
+*Scorchbeast Queen*: **** rounds at base and **** at best; w/o Adrenaline: **** base, **** best.
