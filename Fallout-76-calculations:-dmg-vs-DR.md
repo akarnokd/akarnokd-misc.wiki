@@ -153,7 +153,7 @@ Base DR | Base | TK + Perf | AA + TK + Perf | Increase
 To summarize, the cost of killing the Scorchbeast Queen is:
 
 Weapon | Base | Base + Max AA | Perks | Perks + Max AA | Perks + Adrenaline | Perks + Adrenaline + Max AA |
------|------:|---------:|---------:|---------:|---------:|---------:|
+-----|------:|---------:|---------:|---------:|---------:|---------:|------:
 Minigun | 25 | 9,523 | 5,947 | 4146 | 2585 | 2,182 | 1361
 Gatling Gun | 84 | 1822 | 1136 | 791 | 493 | 416 | 260
 Super Sledge | 150 | 825 | 386 | 358 | 175 | 188 | 109
