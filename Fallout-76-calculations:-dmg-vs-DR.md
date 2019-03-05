@@ -23,7 +23,7 @@ The following tables try to summarize the cross-effects of these:
 ### Minigun
 
 Base damage: **25**.
-Possible DR reductions: *Stabilized* Perk 45%, *Anti-armor* effect 50%.
+Possible DR reductions: *Stabilized* Perk 45%, *Anti-armor* effect 50%. Combined: 72.5%
 
 Base DR | Base | Stabilized | AA + St | Increase
 ----------|------------------:|-----------:|--------------:|-------------:
@@ -51,3 +51,19 @@ Base DR | Base | Stabilized | AA + St | Increase
 
 *Scorchbeast Queen*: **2,182** rounds at base and **1361** at best.
 
+### Super Sledge
+
+Base damage: **150**.
+Possible DR reductions: *Incisor* Perk 75%, *Anti-armor* effect 50%. Combined: 87.5%
+
+Base DR | Base | Incisor | AA + Inc | Increase
+----------|------------------:|-----------:|--------------:|-------------:
+25 | 144.49 | 148.5 | 148.5 | 2.7%
+50 | 112.12 | 148.5 | 148.5 | 32.4%
+75 | 96.66 | 148.5 | 148.5 | 53.6
+100 | 86.99 | 144.49 | 148.5 | 70,7%
+150 | 75 | 124.75 | 148.5 | 98%
+200 | 67.5 | 112.12 | 144.49 | 114%
+300 | 58.19 | 96.65 | 124.57 | 113%
+
+*Scorchbeast Queen*: **825** swings at base and **386** at best.
