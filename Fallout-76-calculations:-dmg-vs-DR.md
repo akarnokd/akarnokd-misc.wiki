@@ -53,6 +53,37 @@ Base DR | Base | Stabilized | AA + St | Increase
 
 Note though that Adrenaline has to be popped up via kills as the effect lasts 30 seconds after each kill. Without Adrenaline, the numbers are: **4146** rounds at base and **2585** at best.
 
+### Gatling Gun
+
+Base damage: **84**.
+Possible DR reductions: *Stabilized* Perk 45%, *Anti-armor* effect 50%. Combined: 72.5%
+
+Base DR | Base | Stabilized | AA + St | Increase
+----------|------------------:|-----------:|--------------:|-------------:
+25 | 65.44 | 81.45 | 83.16 | 27%
+50 | 50.78 | 63.20 | 81.45 | 60.4%
+75 | 43.77 | 54.48 | 70.22 | 60.4%
+100 | 39.40 | 49.04 | 63.20 | 60.4%
+150 | 33.96 | 42.27 | 54.48 | 60.4%
+200 | 30.57 | 38.05 | 49.04 | 60.4%
+300 | 26.36 | 32.80 | 42.27 | 60,4%
+
+*Scorchbeast Queen*: **1822** rounds at base and **1136** at best.
+
+The base damage can be further improved via *Heavy Gunner* perks (+60% damage), *Bloody mess* (+15% damage) and *Adrenaline* (+60% damage) for a total of 194.4% more damage increase: **247,3**:
+
+Base DR | Base | Stabilized | AA + St | Increase
+----------|------------------:|--------------:|-------------:|------:
+25 | 244.82 | 244.82 | 244.82
+50 | 221.96 | 244.82 | 244.82
+75 | 191.35 | 238.15 | 244.82
+100 | 172.23 | 214.35 | 244.82
+150 | 148.47 | 184.79 | 238.15
+200 | 133.63 | 166.32 | 214.35
+300 | 115.21 | 143.38 | 184.79
+
+*Scorchbeast Queen*: **416** rounds at base and **260** at best; w/o Adrenaline: **791** base, **493** best.
+
 ### Super Sledge
 
 Base damage: **150**.
@@ -82,6 +113,8 @@ Base DR | Base | Incisor | AA + Inc | Increase
 200 | 295 | 437 | 437 | 48.1%
 300 | 254 | 422 | 437 | 75%
 
-*Scorchbeast Queen*: **188** swings at base and **109** at best; w/o Adrenaline: **358** base, **175** w/o Adrenaline.
+*Scorchbeast Queen*: **188** swings at base and **109** at best; w/o Adrenaline: **358** base, **175** best.
 
 *Note that due to the cap in the formula, this deals the maximum possible damage against all the listed DRs.*
+
+### Handmade Rifle
